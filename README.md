@@ -1,4 +1,4 @@
-# ICP grill
+# ICP fill
 
 A skill for your CXL personal OS. It fills the holes in your ICP (`wiki/brand/icp.md`):
 
@@ -22,7 +22,7 @@ You need these already:
 Open your personal OS folder in Claude Code and paste this to Claude:
 
 ```
-Run this in my project folder: mkdir -p .claude/skills/icp-grill && curl -fsSL https://raw.githubusercontent.com/bionicbutterfly13/icp-grill/main/skills/icp-grill/SKILL.md -o .claude/skills/icp-grill/SKILL.md
+Run this in my project folder: mkdir -p .claude/skills/icp-fill && curl -fsSL https://raw.githubusercontent.com/bionicbutterfly13/icp-fill/main/skills/icp-fill/SKILL.md -o .claude/skills/icp-fill/SKILL.md
 ```
 
 Then quit and reopen Claude Code.
@@ -30,7 +30,7 @@ Then quit and reopen Claude Code.
 ## Use
 
 ```
-/icp-grill raw/voc/ path/to/another-file.csv
+/icp-fill raw/voc/ path/to/another-file.csv
 ```
 
 ## Credits
