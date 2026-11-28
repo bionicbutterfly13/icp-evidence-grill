@@ -1,10 +1,10 @@
 ---
-name: icp-fill
+name: icp-evidence-grill
 description: Fill the open tags in the Marketing Brain ICP (wiki/brand/icp.md). Reads the folders or files the user names, maps what they prove onto each (inferred), (vague), hypothesis, proxy and (gate) line, then grills the user on what is still open. Use when the user asks to fill gaps in their ICP, confirm inferred ICP lines, or "grill me on my ICP". Not for generic plans or code: those use Matt Pocock's grill-me and grill-with-docs as written.
 argument-hint: "[path ...] folders or files to map onto the ICP"
 ---
 
-# ICP fill
+# ICP evidence grill
 
 Turns an ICP full of tags into one backed by sources. Two passes: **map** your documents onto the open lines, then **grill** you on what they could not settle. Every answer is either a fact from you or a pointer to another source.
 
