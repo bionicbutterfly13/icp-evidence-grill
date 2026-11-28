@@ -1,0 +1,11 @@
+{
+  "name": "icp-grill",
+  "version": "0.1.0",
+  "description": "Fill the open tags in your Marketing Brain ICP. Point it at folders or files, it maps what they prove onto wiki/brand/icp.md, then grills you on what is still open, using Matt Pocock's grilling and domain-modeling skills.",
+  "author": { "name": "Mani Saint-Victor, MD" },
+  "homepage": "https://github.com/bionicbutterfly13/icp-grill",
+  "repository": "https://github.com/bionicbutterfly13/icp-grill",
+  "license": "MIT",
+  "keywords": ["cxl", "marketing-brain", "icp", "grill-me", "grill-with-docs"],
+  "skills": ["./skills/grill"]
+}

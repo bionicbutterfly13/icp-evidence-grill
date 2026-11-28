@@ -1,0 +1,9 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "icp-grill",
+  "description": "ICP gap filler for the CXL AI Native Marketer cohort.",
+  "owner": { "name": "Mani Saint-Victor, MD" },
+  "plugins": [
+    { "name": "icp-grill", "description": "Map your documents onto the ICP's open tags, then get grilled on the rest.", "source": "./", "category": "productivity" }
+  ]
+}
