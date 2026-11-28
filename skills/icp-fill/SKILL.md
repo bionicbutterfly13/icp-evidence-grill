@@ -26,17 +26,18 @@ List every line in `icp.md` tagged **(inferred)**, **(vague)**, **hypothesis**, 
 
 ## 2. Map the documents
 
-The arguments are paths: folders, files, or both. None given: ask for them, or skip to step 3.
+The arguments are sources: folders, files, web links, or text pasted into the chat. None given is fine.
 
-1. **Enumerate** every file under each path with a shell listing (`find`), not by eye. Show the count and the list. Read every file in full; say which you could not read (scans, binaries) and why.
-2. **Classify** each file by the CXL folders: customer evidence (`raw/voc/`), the brand's own copy (`raw/brand/`), strategy (`raw/strategy/`), performance (`raw/performance/`). Only customer evidence can confirm who buys. Brand copy never counts as their words. Strategy is direction only.
-3. **File it.** A file outside `raw/` gets proposed into its matching folder. Copy only after a yes, so every Source line cites a path in the repo. Never move or delete the original.
-4. **Map** each gap to what the files show, one row each:
+1. **Offer what is already in their folder.** List every file under `raw/` (its subfolders and loose files at the top) that the ICP's "Sources" section does not cite yet. Skip `raw/voc/example/` and `raw/brand/example/`. Show the count and the list, and ask which to bring in: all, some, or none.
+2. **Enumerate** every file under each path they gave, plus the ones they picked, with a shell listing (`find`), not by eye. Show the count and the list. Read every file and link in full; say which you could not read (scans, binaries, blocked pages) and why. Save each link and paste as a dated file in its `raw/` folder, so it can be cited.
+3. **Classify** each file by the CXL folders: customer evidence (`raw/voc/`), the brand's own copy (`raw/brand/`), strategy (`raw/strategy/`), performance (`raw/performance/`). Only customer evidence can confirm who buys. Brand copy never counts as their words. Strategy is direction only.
+4. **File it.** A file outside `raw/` gets proposed into its matching folder. Copy only after a yes, so every Source line cites a path in the repo. Never move or delete the original.
+5. **Map** each gap to what the files show, one row each:
 
    `G# | ICP line | evidence (verbatim) | source file:line | proposal: confirm / rewrite / cut / still open`
 
    A quote stays verbatim, grammar and slang intact. A file that contradicts a line gets its own row: show both, do not pick.
-5. **Apply** only the rows the user approves. A confirmed line loses its tag and gains its source. Rows marked still open go to step 3.
+6. **Apply** only the rows the user approves. A confirmed line loses its tag and gains its source. Rows marked still open go to step 3.
 
 ## 3. Grill on what is left
 
